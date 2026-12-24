@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 73907,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "b186e3f369582949ae063b87e98b2fb33dcd257cea144ad24b355fb8d32d26b7",
+      "sha256": "b186e3f369582949ae063b87e98b2fb33dcd257cea144ad24b355fb8d32d26b7"
+    },
+    "source": {
+      "bytes": 7913,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7ac67bf6ca07433657431762711bdb88251cf0aecf28f14431fd86b12bd8739e",
+      "sha256": "7ac67bf6ca07433657431762711bdb88251cf0aecf28f14431fd86b12bd8739e"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Cody and Detore's Question 6.6 (arXiv:2601.04351v2, §6, p. 21) by showing that a graph is (3,2)-perfect on nonempty induced subgraphs exactly when its vertices can be partitioned into at most two sets, each inducing a disjoint union of cliques. The forbidden monochromatic triples are exactly the induced three-vertex paths. For each cycle power the minimum number of colors is the order divided by the maximum size of a color class, rounded up. Odd antiholes of order at least seven form an infinite family of minimal obstructions.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "dc5ae31c25425907c237bdb5fd8e93d009aa6b37",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/dc5ae31c25425907c237bdb5fd8e93d009aa6b37/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion66.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 73907,
+      "sha256": "b186e3f369582949ae063b87e98b2fb33dcd257cea144ad24b355fb8d32d26b7",
+      "url": "/api/v1/collected-papers/cody-detore-2026-question-66/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T02:16:50.130890594Z",
+    "record": "cody-detore-2026-question-66",
+    "repository_name": "10.5281-zenodo.25586216-two-subcolors-characterize-3-2-perfect-graphs-an-answer-to-cody-and-detore",
+    "source": {
+      "bytes": 7913,
+      "sha256": "7ac67bf6ca07433657431762711bdb88251cf0aecf28f14431fd86b12bd8739e",
+      "url": "/api/v1/collected-papers/cody-detore-2026-question-66/files/source?version=3"
+    },
+    "title": "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T02:16:50.130890594Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "cody-detore-2026-question-66"
+  }
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-24"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/cody-detore-2026-question-66?version=3"
+license: "CC-BY-4.0"

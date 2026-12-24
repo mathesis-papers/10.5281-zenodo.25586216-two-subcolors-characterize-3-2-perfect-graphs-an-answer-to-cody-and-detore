@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-66:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "dc5ae31c25425907c237bdb5fd8e93d009aa6b37",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc5ae31c25425907c237bdb5fd8e93d009aa6b37/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion66.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-66:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-66",
+      "scope": "in_scope",
+      "statement": "A graph is $(3,2)$-perfect under this test if and only if it is\n$2$-subcolorable. For nonempty $G$, equality \\eqref{eq:test} on $G$\nalone suffices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question",
+      "toolchain": null,
+      "version": 3,
+      "work": "cody-detore-2026-question-66"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-66:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "dc5ae31c25425907c237bdb5fd8e93d009aa6b37",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc5ae31c25425907c237bdb5fd8e93d009aa6b37/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion66.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-66:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-66",
+      "scope": "in_scope",
+      "statement": "Every graph of maximum degree at most three is $(3,2)$-perfect, as is\nevery bipartite graph.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question",
+      "toolchain": null,
+      "version": 3,
+      "work": "cody-detore-2026-question-66"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-66:3:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "dc5ae31c25425907c237bdb5fd8e93d009aa6b37",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc5ae31c25425907c237bdb5fd8e93d009aa6b37/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion66.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-66:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-66",
+      "scope": "in_scope",
+      "statement": "For a nonempty finite complete multipartite graph with part sizes\n$n_1,\\ldots,n_m$, the value of $\\chi^3_2$ is\n\\[\n   \\min_{0\\le t\\le \\max_i n_i}\\bigl(t+\\#\\{i:n_i>t\\}\\bigr),\n   \\qquad t\\ \\text{integral}.\n\\]\nThe graph is $(3,2)$-perfect exactly when this minimum is at most two.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question",
+      "toolchain": null,
+      "version": 3,
+      "work": "cody-detore-2026-question-66"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-66:3:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "dc5ae31c25425907c237bdb5fd8e93d009aa6b37",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc5ae31c25425907c237bdb5fd8e93d009aa6b37/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion66.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-66:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-66",
+      "scope": "in_scope",
+      "statement": "Suppose $n\\ge3$ and $\\ell\\ge1$ are integers. Put $a=\\alpha^3_2(C_n^\\ell)$\nand write $n=q(2\\ell+1)+s$ with $0\\le s\\le 2\\ell$. Then\n\\[\n a=\\begin{cases}\n n & n\\le 2\\ell+1,\\\\\n q(\\ell+1)+\\max\\{0,s-\\ell\\} & n\\ge 2\\ell+2,\n \\end{cases}\n \\qquad \\chi^3_2(C_n^\\ell)=\\left\\lceil n/a\\right\\rceil .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question",
+      "toolchain": null,
+      "version": 3,
+      "work": "cody-detore-2026-question-66"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-66:3:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "dc5ae31c25425907c237bdb5fd8e93d009aa6b37",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc5ae31c25425907c237bdb5fd8e93d009aa6b37/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion66.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-66:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-66",
+      "scope": "in_scope",
+      "statement": "Every $P_n^\\ell$ with $n,\\ell\\ge1$ is $(3,2)$-perfect. For $n\\ge3$,\n$C_n^\\ell$ is $(3,2)$-perfect exactly when $n\\le2\\ell+1$ or\n$2j\\ell\\le n\\le2j(\\ell+1)$ for some positive integer $j$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question",
+      "toolchain": null,
+      "version": 3,
+      "work": "cody-detore-2026-question-66"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:cody-detore-2026-question-66:3:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "dc5ae31c25425907c237bdb5fd8e93d009aa6b37",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/dc5ae31c25425907c237bdb5fd8e93d009aa6b37/D5/S3/Combinatorics/Graph/GeneralPosition/CodyDetoreQuestion66.lean"
+      },
+      "lineage": "collected:cody-detore-2026-question-66:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cody-detore-2026-question-66",
+      "scope": "in_scope",
+      "statement": "The smallest order of a graph failing $(3,2)$-perfection is six.\nEvery odd antihole $\\overline{C_m}$ for odd $m\\ge7$ is a minimal\nforbidden induced subgraph.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Two subcolors characterize (3,2)-perfect graphs: An answer to Cody and Detore's perfection question",
+      "toolchain": null,
+      "version": 3,
+      "work": "cody-detore-2026-question-66"
+    }
+  ]
+}
